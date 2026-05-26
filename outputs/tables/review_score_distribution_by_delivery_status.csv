@@ -1,0 +1,11 @@
+delivery_status,review_score,number_of_orders
+Late,1,3554
+Late,2,606
+Late,3,875
+Late,4,954
+Late,5,1711
+On-time / early,1,5851
+On-time / early,2,2335
+On-time / early,3,7086
+On-time / early,4,18033
+On-time / early,5,55348

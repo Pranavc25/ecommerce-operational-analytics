@@ -1,0 +1,4 @@
+delivery_status,number_of_orders,avg_review_score,median_review_score,low_review_share_percent
+On-time / early,88653,4.29,5.0,9.23
+Late,7700,2.57,2.0,54.03
+Missing delivery date,8,4.5,5.0,12.5

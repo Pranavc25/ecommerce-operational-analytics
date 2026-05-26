@@ -1,0 +1,2 @@
+comparison,test_used,on_time_orders,late_orders,on_time_avg_review_score,late_avg_review_score,u_statistic,p_value
+On-time / early vs Late,Mann-Whitney U test,88653,7700,4.29,2.57,530208489.0,0.0

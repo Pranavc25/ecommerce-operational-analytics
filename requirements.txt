@@ -1,0 +1,6 @@
+duckdb
+pandas
+matplotlib
+jupyter
+ipykernel
+scipy

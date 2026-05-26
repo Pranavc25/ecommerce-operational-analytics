@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw data files
+data/raw/*.csv
+data/raw/*.zip
+
+# DuckDB database files
+*.duckdb
+*.db
+
+# OS files
+.DS_Store
+Thumbs.db
